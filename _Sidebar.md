@@ -7,4 +7,5 @@ _Write an intro for this page above the generated block._
 
 - [[Animation Reference]]
 - [[Hooks Reference]]
+- [[ConVars Reference]]
 <!-- END GENERATED API REFERENCE -->
