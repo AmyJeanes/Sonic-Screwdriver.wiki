@@ -9,9 +9,9 @@ _Write an intro for this page above the generated block._
 
 | ConVar | Default | Flags | Realm | Description |
 |-|-|-|-|-|
-| `sonic_dynamiclight` | `1` | `FCVAR_ARCHIVE` | Client | - |
-| `sonic_give_on_spawn` | `0` | `FCVAR_ARCHIVE` `FCVAR_USERINFO` | Client | - |
-| `sonic_light` | `1` | `FCVAR_ARCHIVE` | Client | - |
+| [`sonic_dynamiclight`](https://github.com/AmyJeanes/Sonic-Screwdriver/blob/dev/lua/sonicsd/cl_options.lua) | `1` | `FCVAR_ARCHIVE` | Client | - |
+| [`sonic_give_on_spawn`](https://github.com/AmyJeanes/Sonic-Screwdriver/blob/dev/lua/sonicsd/cl_options.lua) | `0` | `FCVAR_ARCHIVE` `FCVAR_USERINFO` | Client | - |
+| [`sonic_light`](https://github.com/AmyJeanes/Sonic-Screwdriver/blob/dev/lua/sonicsd/cl_options.lua) | `1` | `FCVAR_ARCHIVE` | Client | - |
 | [`sonic_light_b`](https://github.com/AmyJeanes/Sonic-Screwdriver/blob/dev/lua/sonicsd/cl_options.lua#L18) | `0` | `FCVAR_ARCHIVE` | Client | - |
 | [`sonic_light_g`](https://github.com/AmyJeanes/Sonic-Screwdriver/blob/dev/lua/sonicsd/cl_options.lua#L17) | `255` | `FCVAR_ARCHIVE` | Client | - |
 | [`sonic_light_r`](https://github.com/AmyJeanes/Sonic-Screwdriver/blob/dev/lua/sonicsd/cl_options.lua#L16) | `0` | `FCVAR_ARCHIVE` | Client | - |
@@ -22,8 +22,8 @@ _Write an intro for this page above the generated block._
 | [`sonic_lightoff_g`](https://github.com/AmyJeanes/Sonic-Screwdriver/blob/dev/lua/sonicsd/cl_options.lua#L23) | `255` | `FCVAR_ARCHIVE` | Client | - |
 | [`sonic_lightoff_r`](https://github.com/AmyJeanes/Sonic-Screwdriver/blob/dev/lua/sonicsd/cl_options.lua#L22) | `0` | `FCVAR_ARCHIVE` | Client | - |
 | [`sonic_model`](https://github.com/AmyJeanes/Sonic-Screwdriver/blob/dev/lua/sonicsd/cl_options.lua#L25) | `0` | `FCVAR_ARCHIVE` `FCVAR_USERINFO` | Client | - |
-| `sonic_should_set_default_colors` | `1` | `FCVAR_ARCHIVE` | Client | - |
-| `sonic_sound` | `1` | `FCVAR_ARCHIVE` | Client | - |
+| [`sonic_should_set_default_colors`](https://github.com/AmyJeanes/Sonic-Screwdriver/blob/dev/lua/sonicsd/cl_options.lua) | `1` | `FCVAR_ARCHIVE` | Client | - |
+| [`sonic_sound`](https://github.com/AmyJeanes/Sonic-Screwdriver/blob/dev/lua/sonicsd/cl_options.lua) | `1` | `FCVAR_ARCHIVE` | Client | - |
 
 ## Console Commands
 
