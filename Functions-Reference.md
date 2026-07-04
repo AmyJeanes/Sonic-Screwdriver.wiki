@@ -7,6 +7,11 @@ _Write an intro for this page above the generated block._
 
 | Function | Description |
 |-|-|
-| [`SonicSD:AddSonic`](https://github.com/AmyJeanes/Sonic-Screwdriver/blob/dev/lua/sonicsd/sh_sonics.lua#L43)(`t`: _unknown_) | - |
-| [`SonicSD:GiveSonic`](https://github.com/AmyJeanes/Sonic-Screwdriver/blob/dev/lua/sonicsd/sh_sonics.lua#L127)(`ply`: _unknown_, `command`: _unknown_, `args`: _unknown_) | - |
+| [`SonicSD:AddFavorite`](https://github.com/AmyJeanes/Sonic-Screwdriver/blob/dev/lua/sonicsd/sh_sonics.lua#L19)(`id`: _unknown_) | - |
+| [`SonicSD:AddSonic`](https://github.com/AmyJeanes/Sonic-Screwdriver/blob/dev/lua/sonicsd/sh_sonics.lua#L47)(`t`: _unknown_) | - |
+| [`SonicSD:GiveSonic`](https://github.com/AmyJeanes/Sonic-Screwdriver/blob/dev/lua/sonicsd/sh_sonics.lua#L131)(`ply`: _unknown_, `command`: _unknown_, `args`: _unknown_) | - |
+| [`SonicSD:IsFavorite`](https://github.com/AmyJeanes/Sonic-Screwdriver/blob/dev/lua/sonicsd/sh_sonics.lua#L25)(`id`: _unknown_) | - |
+| [`SonicSD:LoadFolder`](https://github.com/AmyJeanes/Sonic-Screwdriver/blob/dev/lua/autorun/sonicsd.lua#L6)(`folder`: _unknown_, `addonly`: _unknown_, `noprefix`: _unknown_) | - |
+| [`SonicSD:RemoveFavorite`](https://github.com/AmyJeanes/Sonic-Screwdriver/blob/dev/lua/sonicsd/sh_sonics.lua#L30)(`id`: _unknown_) | - |
+| [`SonicSD:ToggleFavorite`](https://github.com/AmyJeanes/Sonic-Screwdriver/blob/dev/lua/sonicsd/sh_sonics.lua#L36)(`id`: _unknown_) | - |
 <!-- END GENERATED API REFERENCE -->

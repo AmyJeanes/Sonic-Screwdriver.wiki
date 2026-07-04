@@ -7,7 +7,16 @@ _Write an intro for this page above the generated block._
 
 | Function | Description |
 |-|-|
-| [`SWEP:GetSonic`](https://github.com/AmyJeanes/Sonic-Screwdriver/blob/dev/lua/weapons/swep_sonicsd/shared.lua#L53)() -> `table` | - |
-| [`SWEP:GetSonicMode`](https://github.com/AmyJeanes/Sonic-Screwdriver/blob/dev/lua/weapons/swep_sonicsd/shared.lua#L36)() -> `boolean` | - |
-| [`SWEP:PointingAt`](https://github.com/AmyJeanes/Sonic-Screwdriver/blob/dev/lua/weapons/swep_sonicsd/modules/sh_doctorwho.lua#L269)(`ent`: [`Entity`](https://wiki.facepunch.com/gmod/Entity)) | - |
+| [`SWEP:AddFunction`](https://github.com/AmyJeanes/Sonic-Screwdriver/blob/dev/lua/weapons/swep_sonicsd/shared.lua#L92)(`func`: _unknown_) | - |
+| [`SWEP:AddHook`](https://github.com/AmyJeanes/Sonic-Screwdriver/blob/dev/lua/weapons/swep_sonicsd/shared.lua#L100)(`name`: _unknown_, `id`: _unknown_, `func`: _unknown_) | Hook system for modules |
+| [`SWEP:CallHook`](https://github.com/AmyJeanes/Sonic-Screwdriver/blob/dev/lua/weapons/swep_sonicsd/shared.lua#L113)(`name`: _unknown_, `...`: _unknown_) -> `(nil,nil,nil,nil,nil,nil)` | - |
+| [`SWEP:GetSonic`](https://github.com/AmyJeanes/Sonic-Screwdriver/blob/dev/lua/weapons/swep_sonicsd/shared.lua#L56)() -> `table` | - |
+| [`SWEP:GetSonicID`](https://github.com/AmyJeanes/Sonic-Screwdriver/blob/dev/lua/weapons/swep_sonicsd/shared.lua#L10)() | - |
+| [`SWEP:GetSonicMode`](https://github.com/AmyJeanes/Sonic-Screwdriver/blob/dev/lua/weapons/swep_sonicsd/shared.lua#L38)() -> `boolean` | - |
+| [`SWEP:LoadFolder`](https://github.com/AmyJeanes/Sonic-Screwdriver/blob/dev/lua/weapons/swep_sonicsd/shared.lua#L125)(`folder`: _unknown_, `addonly`: _unknown_, `noprefix`: _unknown_) | - |
+| [`SWEP:MoveTARDIS`](https://github.com/AmyJeanes/Sonic-Screwdriver/blob/dev/lua/weapons/swep_sonicsd/modules/sh_doctorwho.lua#L23)(`ent`: _unknown_, `callback`: _unknown_) | - |
+| [`SWEP:PointingAt`](https://github.com/AmyJeanes/Sonic-Screwdriver/blob/dev/lua/weapons/swep_sonicsd/modules/sh_doctorwho.lua#L270)(`ent`: [`Entity`](https://wiki.facepunch.com/gmod/Entity)) | - |
+| [`SWEP:RemoveHook`](https://github.com/AmyJeanes/Sonic-Screwdriver/blob/dev/lua/weapons/swep_sonicsd/shared.lua#L106)(`name`: _unknown_, `id`: _unknown_) | - |
+| [`SWEP:SetSonicID`](https://github.com/AmyJeanes/Sonic-Screwdriver/blob/dev/lua/weapons/swep_sonicsd/shared.lua#L15)(`id`: _unknown_) | - |
+| [`SWEP:SetSonicMode`](https://github.com/AmyJeanes/Sonic-Screwdriver/blob/dev/lua/weapons/swep_sonicsd/shared.lua#L43)(`mode`: _unknown_) | - |
 <!-- END GENERATED API REFERENCE -->
