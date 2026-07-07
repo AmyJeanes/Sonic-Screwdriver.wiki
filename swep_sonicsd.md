@@ -10,7 +10,7 @@ _Write an intro for this page above the generated block._
 | [`SWEP:AddFunction`](https://github.com/AmyJeanes/Sonic-Screwdriver/blob/dev/lua/weapons/swep_sonicsd/shared.lua#L95)(`func`: `function`) | - |
 | [`SWEP:AddHook`](https://github.com/AmyJeanes/Sonic-Screwdriver/blob/dev/lua/weapons/swep_sonicsd/shared.lua#L106)(`name`: `string`, `id`: `string`, `func`: `function`) | Hook system for modules |
 | [`SWEP:CallHook`](https://github.com/AmyJeanes/Sonic-Screwdriver/blob/dev/lua/weapons/swep_sonicsd/shared.lua#L122)(`name`: `string`, `...`: _unknown_) -> `(nil,nil,nil,nil,nil,nil)` | - |
-| [`SWEP:GetSonic`](https://github.com/AmyJeanes/Sonic-Screwdriver/blob/dev/lua/weapons/swep_sonicsd/shared.lua#L58)() -> `sonicsd_sonic` | - |
+| [`SWEP:GetSonic`](https://github.com/AmyJeanes/Sonic-Screwdriver/blob/dev/lua/weapons/swep_sonicsd/shared.lua#L58)() -> [`sonicsd_sonic`](Sonic-Reference#sonicsd_sonic) | - |
 | [`SWEP:GetSonicID`](https://github.com/AmyJeanes/Sonic-Screwdriver/blob/dev/lua/weapons/swep_sonicsd/shared.lua#L10)() -> `string` | - |
 | [`SWEP:GetSonicMode`](https://github.com/AmyJeanes/Sonic-Screwdriver/blob/dev/lua/weapons/swep_sonicsd/shared.lua#L39)() -> `boolean` | - |
 | [`SWEP:LoadFolder`](https://github.com/AmyJeanes/Sonic-Screwdriver/blob/dev/lua/weapons/swep_sonicsd/shared.lua#L137)(`folder`: `string`, `addonly`: `boolean?`, `noprefix`: `boolean?`) | - |

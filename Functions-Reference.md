@@ -8,7 +8,7 @@ _Write an intro for this page above the generated block._
 | Function | Description |
 |-|-|
 | [`SonicSD:AddFavorite`](https://github.com/AmyJeanes/Sonic-Screwdriver/blob/dev/lua/sonicsd/sh_sonics.lua#L20)(`id`: `string`) | - |
-| [`SonicSD:AddSonic`](https://github.com/AmyJeanes/Sonic-Screwdriver/blob/dev/lua/sonicsd/sh_sonics.lua#L87)(`t`: `sonicsd_sonic`) | - |
+| [`SonicSD:AddSonic`](https://github.com/AmyJeanes/Sonic-Screwdriver/blob/dev/lua/sonicsd/sh_sonics.lua#L87)(`t`: [`sonicsd_sonic`](Sonic-Reference#sonicsd_sonic)) | - |
 | [`SonicSD:GiveSonic`](https://github.com/AmyJeanes/Sonic-Screwdriver/blob/dev/lua/sonicsd/sh_sonics.lua#L175)(`ply`: [`Player`](https://wiki.facepunch.com/gmod/Player), `command`: `string?`, `args`: `table`) | - |
 | [`SonicSD:IsFavorite`](https://github.com/AmyJeanes/Sonic-Screwdriver/blob/dev/lua/sonicsd/sh_sonics.lua#L27)(`id`: `string`) | - |
 | [`SonicSD:LoadFolder`](https://github.com/AmyJeanes/Sonic-Screwdriver/blob/dev/lua/autorun/sonicsd.lua#L9)(`folder`: `string?`, `addonly`: `boolean?`, `noprefix`: `boolean?`) | - |
