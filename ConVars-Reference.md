@@ -29,5 +29,5 @@ _Write an intro for this page above the generated block._
 
 | Command | Realm | Description |
 |-|-|-|
-| [`sonicsd_give`](https://github.com/AmyJeanes/Sonic-Screwdriver/blob/dev/lua/sonicsd/sh_sonics.lua#L153) | Server | - |
+| [`sonicsd_give`](https://github.com/AmyJeanes/Sonic-Screwdriver/blob/dev/lua/sonicsd/sh_sonics.lua#L161) | Server | - |
 <!-- END GENERATED API REFERENCE -->
