@@ -11,9 +11,9 @@ Listen with `SWEP:AddHook(name, id, func)`.
 
 | Hook | Realm | Fired on |
 |-|-|-|
-| [`CanMove`](https://github.com/AmyJeanes/Sonic-Screwdriver/blob/dev/lua/weapons/swep_sonicsd/init.lua#L38)(`self:GetOwner()`: _unknown_, `ent`: [`Entity`](https://wiki.facepunch.com/gmod/Entity)) | Server | [`swep_sonicsd`](swep_sonicsd) |
-| [`CanTool`](https://github.com/AmyJeanes/Sonic-Screwdriver/blob/dev/lua/weapons/swep_sonicsd/init.lua#L44)(`self:GetOwner()`: _unknown_, `ent`: [`Entity`](https://wiki.facepunch.com/gmod/Entity)) | Server | [`swep_sonicsd`](swep_sonicsd) |
-| [`CanUse`](https://github.com/AmyJeanes/Sonic-Screwdriver/blob/dev/lua/weapons/swep_sonicsd/init.lua#L32)(`self:GetOwner()`: _unknown_, `ent`: [`Entity`](https://wiki.facepunch.com/gmod/Entity)) | Server | [`swep_sonicsd`](swep_sonicsd) |
+| [`CanMove`](https://github.com/AmyJeanes/Sonic-Screwdriver/blob/dev/lua/weapons/swep_sonicsd/init.lua#L38)(`self:GetOwner()`: [`Entity`](https://wiki.facepunch.com/gmod/Entity), `ent`: [`Entity`](https://wiki.facepunch.com/gmod/Entity)) | Server | [`swep_sonicsd`](swep_sonicsd) |
+| [`CanTool`](https://github.com/AmyJeanes/Sonic-Screwdriver/blob/dev/lua/weapons/swep_sonicsd/init.lua#L44)(`self:GetOwner()`: [`Entity`](https://wiki.facepunch.com/gmod/Entity), `ent`: [`Entity`](https://wiki.facepunch.com/gmod/Entity)) | Server | [`swep_sonicsd`](swep_sonicsd) |
+| [`CanUse`](https://github.com/AmyJeanes/Sonic-Screwdriver/blob/dev/lua/weapons/swep_sonicsd/init.lua#L32)(`self:GetOwner()`: [`Entity`](https://wiki.facepunch.com/gmod/Entity), `ent`: [`Entity`](https://wiki.facepunch.com/gmod/Entity)) | Server | [`swep_sonicsd`](swep_sonicsd) |
 | [`Hold`](https://github.com/AmyJeanes/Sonic-Screwdriver/blob/dev/lua/weapons/swep_sonicsd/init.lua#L134)(`holdData`: `table`) | Server | [`swep_sonicsd`](swep_sonicsd) |
 | [`Holster`](https://github.com/AmyJeanes/Sonic-Screwdriver/blob/dev/lua/weapons/swep_sonicsd/cl_init.lua#L38)(`wep`: [`Entity`](https://wiki.facepunch.com/gmod/Entity)) | Client | [`swep_sonicsd`](swep_sonicsd) |
 | [`Initialize`](https://github.com/AmyJeanes/Sonic-Screwdriver/blob/dev/lua/weapons/swep_sonicsd/cl_init.lua#L25)() | Shared | [`swep_sonicsd`](swep_sonicsd) |
@@ -30,7 +30,7 @@ Listen with `hook.Add(name, id, func)`.
 
 | Hook | Realm |
 |-|-|
-| [`CanTool`](https://github.com/AmyJeanes/Sonic-Screwdriver/blob/dev/lua/weapons/swep_sonicsd/init.lua#L49)(`owner`: [`Player`](https://wiki.facepunch.com/gmod/Player), `owner:GetEyeTraceNoCursor()`: _unknown_, `""`) | Server |
-| [`PhysgunPickup`](https://github.com/AmyJeanes/Sonic-Screwdriver/blob/dev/lua/weapons/swep_sonicsd/init.lua#L42)(`self:GetOwner()`: _unknown_, `ent`: [`Entity`](https://wiki.facepunch.com/gmod/Entity)) | Server |
-| [`PlayerUse`](https://github.com/AmyJeanes/Sonic-Screwdriver/blob/dev/lua/weapons/swep_sonicsd/init.lua#L36)(`self:GetOwner()`: _unknown_, `ent`: [`Entity`](https://wiki.facepunch.com/gmod/Entity)) | Server |
+| [`CanTool`](https://github.com/AmyJeanes/Sonic-Screwdriver/blob/dev/lua/weapons/swep_sonicsd/init.lua#L49)(`owner`: [`Player`](https://wiki.facepunch.com/gmod/Player), `owner:GetEyeTraceNoCursor()`: [`TraceResult`](https://wiki.facepunch.com/gmod/Structures/TraceResult), `""`) | Server |
+| [`PhysgunPickup`](https://github.com/AmyJeanes/Sonic-Screwdriver/blob/dev/lua/weapons/swep_sonicsd/init.lua#L42)(`self:GetOwner()`: [`Entity`](https://wiki.facepunch.com/gmod/Entity), `ent`: [`Entity`](https://wiki.facepunch.com/gmod/Entity)) | Server |
+| [`PlayerUse`](https://github.com/AmyJeanes/Sonic-Screwdriver/blob/dev/lua/weapons/swep_sonicsd/init.lua#L36)(`self:GetOwner()`: [`Entity`](https://wiki.facepunch.com/gmod/Entity), `ent`: [`Entity`](https://wiki.facepunch.com/gmod/Entity)) | Server |
 <!-- END GENERATED API REFERENCE -->
