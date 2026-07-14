@@ -9,25 +9,25 @@ _Write an intro for this page above the generated block._
 
 | ConVar | Default | Flags | Realm | Description |
 |-|-|-|-|-|
-| [`sonic_dynamiclight`](https://github.com/AmyJeanes/Sonic-Screwdriver/blob/dev/lua/sonicsd/cl_options.lua) | `1` | `FCVAR_ARCHIVE` | Client | - |
-| [`sonic_give_on_spawn`](https://github.com/AmyJeanes/Sonic-Screwdriver/blob/dev/lua/sonicsd/cl_options.lua) | `0` | `FCVAR_ARCHIVE` `FCVAR_USERINFO` | Client | - |
-| [`sonic_light`](https://github.com/AmyJeanes/Sonic-Screwdriver/blob/dev/lua/sonicsd/cl_options.lua) | `1` | `FCVAR_ARCHIVE` | Client | - |
-| [`sonic_light_b`](https://github.com/AmyJeanes/Sonic-Screwdriver/blob/dev/lua/sonicsd/cl_options.lua#L18) | `0` | `FCVAR_ARCHIVE` | Client | - |
-| [`sonic_light_g`](https://github.com/AmyJeanes/Sonic-Screwdriver/blob/dev/lua/sonicsd/cl_options.lua#L17) | `255` | `FCVAR_ARCHIVE` | Client | - |
-| [`sonic_light_r`](https://github.com/AmyJeanes/Sonic-Screwdriver/blob/dev/lua/sonicsd/cl_options.lua#L16) | `0` | `FCVAR_ARCHIVE` | Client | - |
-| [`sonic_light2_b`](https://github.com/AmyJeanes/Sonic-Screwdriver/blob/dev/lua/sonicsd/cl_options.lua#L21) | `0` | `FCVAR_ARCHIVE` | Client | - |
-| [`sonic_light2_g`](https://github.com/AmyJeanes/Sonic-Screwdriver/blob/dev/lua/sonicsd/cl_options.lua#L20) | `255` | `FCVAR_ARCHIVE` | Client | - |
-| [`sonic_light2_r`](https://github.com/AmyJeanes/Sonic-Screwdriver/blob/dev/lua/sonicsd/cl_options.lua#L19) | `0` | `FCVAR_ARCHIVE` | Client | - |
-| [`sonic_lightoff_b`](https://github.com/AmyJeanes/Sonic-Screwdriver/blob/dev/lua/sonicsd/cl_options.lua#L24) | `0` | `FCVAR_ARCHIVE` | Client | - |
-| [`sonic_lightoff_g`](https://github.com/AmyJeanes/Sonic-Screwdriver/blob/dev/lua/sonicsd/cl_options.lua#L23) | `255` | `FCVAR_ARCHIVE` | Client | - |
-| [`sonic_lightoff_r`](https://github.com/AmyJeanes/Sonic-Screwdriver/blob/dev/lua/sonicsd/cl_options.lua#L22) | `0` | `FCVAR_ARCHIVE` | Client | - |
-| [`sonic_model`](https://github.com/AmyJeanes/Sonic-Screwdriver/blob/dev/lua/sonicsd/cl_options.lua#L25) | `0` | `FCVAR_ARCHIVE` `FCVAR_USERINFO` | Client | - |
-| [`sonic_should_set_default_colors`](https://github.com/AmyJeanes/Sonic-Screwdriver/blob/dev/lua/sonicsd/cl_options.lua) | `1` | `FCVAR_ARCHIVE` | Client | - |
-| [`sonic_sound`](https://github.com/AmyJeanes/Sonic-Screwdriver/blob/dev/lua/sonicsd/cl_options.lua) | `1` | `FCVAR_ARCHIVE` | Client | - |
+| [`sonic_dynamiclight`](https://github.com/AmyJeanes/Sonic-Screwdriver/blob/main/lua/sonicsd/cl_options.lua) | `1` | `FCVAR_ARCHIVE` | Client | - |
+| [`sonic_give_on_spawn`](https://github.com/AmyJeanes/Sonic-Screwdriver/blob/main/lua/sonicsd/cl_options.lua) | `0` | `FCVAR_ARCHIVE` `FCVAR_USERINFO` | Client | - |
+| [`sonic_light`](https://github.com/AmyJeanes/Sonic-Screwdriver/blob/main/lua/sonicsd/cl_options.lua) | `1` | `FCVAR_ARCHIVE` | Client | - |
+| [`sonic_light_b`](https://github.com/AmyJeanes/Sonic-Screwdriver/blob/main/lua/sonicsd/cl_options.lua#L18) | `0` | `FCVAR_ARCHIVE` | Client | - |
+| [`sonic_light_g`](https://github.com/AmyJeanes/Sonic-Screwdriver/blob/main/lua/sonicsd/cl_options.lua#L17) | `255` | `FCVAR_ARCHIVE` | Client | - |
+| [`sonic_light_r`](https://github.com/AmyJeanes/Sonic-Screwdriver/blob/main/lua/sonicsd/cl_options.lua#L16) | `0` | `FCVAR_ARCHIVE` | Client | - |
+| [`sonic_light2_b`](https://github.com/AmyJeanes/Sonic-Screwdriver/blob/main/lua/sonicsd/cl_options.lua#L21) | `0` | `FCVAR_ARCHIVE` | Client | - |
+| [`sonic_light2_g`](https://github.com/AmyJeanes/Sonic-Screwdriver/blob/main/lua/sonicsd/cl_options.lua#L20) | `255` | `FCVAR_ARCHIVE` | Client | - |
+| [`sonic_light2_r`](https://github.com/AmyJeanes/Sonic-Screwdriver/blob/main/lua/sonicsd/cl_options.lua#L19) | `0` | `FCVAR_ARCHIVE` | Client | - |
+| [`sonic_lightoff_b`](https://github.com/AmyJeanes/Sonic-Screwdriver/blob/main/lua/sonicsd/cl_options.lua#L24) | `0` | `FCVAR_ARCHIVE` | Client | - |
+| [`sonic_lightoff_g`](https://github.com/AmyJeanes/Sonic-Screwdriver/blob/main/lua/sonicsd/cl_options.lua#L23) | `255` | `FCVAR_ARCHIVE` | Client | - |
+| [`sonic_lightoff_r`](https://github.com/AmyJeanes/Sonic-Screwdriver/blob/main/lua/sonicsd/cl_options.lua#L22) | `0` | `FCVAR_ARCHIVE` | Client | - |
+| [`sonic_model`](https://github.com/AmyJeanes/Sonic-Screwdriver/blob/main/lua/sonicsd/cl_options.lua#L25) | `0` | `FCVAR_ARCHIVE` `FCVAR_USERINFO` | Client | - |
+| [`sonic_should_set_default_colors`](https://github.com/AmyJeanes/Sonic-Screwdriver/blob/main/lua/sonicsd/cl_options.lua) | `1` | `FCVAR_ARCHIVE` | Client | - |
+| [`sonic_sound`](https://github.com/AmyJeanes/Sonic-Screwdriver/blob/main/lua/sonicsd/cl_options.lua) | `1` | `FCVAR_ARCHIVE` | Client | - |
 
 ## Console Commands
 
 | Command | Realm | Description |
 |-|-|-|
-| [`sonicsd_give`](https://github.com/AmyJeanes/Sonic-Screwdriver/blob/dev/lua/sonicsd/sh_sonics.lua#L201) | Server | - |
+| [`sonicsd_give`](https://github.com/AmyJeanes/Sonic-Screwdriver/blob/main/lua/sonicsd/sh_sonics.lua#L201) | Server | - |
 <!-- END GENERATED API REFERENCE -->

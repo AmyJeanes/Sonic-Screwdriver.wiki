@@ -7,16 +7,16 @@ _Write an intro for this page above the generated block._
 
 | Function | Description |
 |-|-|
-| [`SWEP:AddFunction`](https://github.com/AmyJeanes/Sonic-Screwdriver/blob/dev/lua/weapons/swep_sonicsd/shared.lua#L96)(`func`: `function`) | - |
-| [`SWEP:AddHook`](https://github.com/AmyJeanes/Sonic-Screwdriver/blob/dev/lua/weapons/swep_sonicsd/shared.lua#L107)(`name`: `string`, `id`: `string`, `func`: `function`) | Hook system for modules |
-| [`SWEP:CallHook`](https://github.com/AmyJeanes/Sonic-Screwdriver/blob/dev/lua/weapons/swep_sonicsd/shared.lua#L124)(`name`: `string`, `...`) | - |
-| [`SWEP:GetSonic`](https://github.com/AmyJeanes/Sonic-Screwdriver/blob/dev/lua/weapons/swep_sonicsd/shared.lua#L59)() -> [`sonicsd_sonic`](Sonic-Reference#sonicsd_sonic) | - |
-| [`SWEP:GetSonicID`](https://github.com/AmyJeanes/Sonic-Screwdriver/blob/dev/lua/weapons/swep_sonicsd/shared.lua#L11)() -> `string` | - |
-| [`SWEP:GetSonicMode`](https://github.com/AmyJeanes/Sonic-Screwdriver/blob/dev/lua/weapons/swep_sonicsd/shared.lua#L40)() -> `boolean` | - |
-| [`SWEP:LoadFolder`](https://github.com/AmyJeanes/Sonic-Screwdriver/blob/dev/lua/weapons/swep_sonicsd/shared.lua#L139)(`folder`: `string`, `addonly`: `boolean?`, `noprefix`: `boolean?`) | - |
-| [`SWEP:MoveTARDIS`](https://github.com/AmyJeanes/Sonic-Screwdriver/blob/dev/lua/weapons/swep_sonicsd/modules/sh_doctorwho.lua#L30)(`ent`: `any`, `callback`: `fun(success: boolean)`) | - |
-| [`SWEP:PointingAt`](https://github.com/AmyJeanes/Sonic-Screwdriver/blob/dev/lua/weapons/swep_sonicsd/modules/sh_doctorwho.lua#L279)(`ent`: [`Entity`](https://wiki.facepunch.com/gmod/Entity)) -> `(0.25\|1\|number)?` | - |
-| [`SWEP:RemoveHook`](https://github.com/AmyJeanes/Sonic-Screwdriver/blob/dev/lua/weapons/swep_sonicsd/shared.lua#L115)(`name`: `string`, `id`: `string`) | - |
-| [`SWEP:SetSonicID`](https://github.com/AmyJeanes/Sonic-Screwdriver/blob/dev/lua/weapons/swep_sonicsd/shared.lua#L17)(`id`: `string`) | - |
-| [`SWEP:SetSonicMode`](https://github.com/AmyJeanes/Sonic-Screwdriver/blob/dev/lua/weapons/swep_sonicsd/shared.lua#L46)(`mode`: `boolean`) | - |
+| [`SWEP:AddFunction`](https://github.com/AmyJeanes/Sonic-Screwdriver/blob/main/lua/weapons/swep_sonicsd/shared.lua#L96)(`func`: `function`) | - |
+| [`SWEP:AddHook`](https://github.com/AmyJeanes/Sonic-Screwdriver/blob/main/lua/weapons/swep_sonicsd/shared.lua#L107)(`name`: `string`, `id`: `string`, `func`: `function`) | Hook system for modules |
+| [`SWEP:CallHook`](https://github.com/AmyJeanes/Sonic-Screwdriver/blob/main/lua/weapons/swep_sonicsd/shared.lua#L124)(`name`: `string`, `...`) | - |
+| [`SWEP:GetSonic`](https://github.com/AmyJeanes/Sonic-Screwdriver/blob/main/lua/weapons/swep_sonicsd/shared.lua#L59)() -> [`sonicsd_sonic`](Sonic-Reference#sonicsd_sonic) | - |
+| [`SWEP:GetSonicID`](https://github.com/AmyJeanes/Sonic-Screwdriver/blob/main/lua/weapons/swep_sonicsd/shared.lua#L11)() -> `string` | - |
+| [`SWEP:GetSonicMode`](https://github.com/AmyJeanes/Sonic-Screwdriver/blob/main/lua/weapons/swep_sonicsd/shared.lua#L40)() -> `boolean` | - |
+| [`SWEP:LoadFolder`](https://github.com/AmyJeanes/Sonic-Screwdriver/blob/main/lua/weapons/swep_sonicsd/shared.lua#L139)(`folder`: `string`, `addonly`: `boolean?`, `noprefix`: `boolean?`) | - |
+| [`SWEP:MoveTARDIS`](https://github.com/AmyJeanes/Sonic-Screwdriver/blob/main/lua/weapons/swep_sonicsd/modules/sh_doctorwho.lua#L30)(`ent`: `any`, `callback`: `fun(success: boolean)`) | - |
+| [`SWEP:PointingAt`](https://github.com/AmyJeanes/Sonic-Screwdriver/blob/main/lua/weapons/swep_sonicsd/modules/sh_doctorwho.lua#L279)(`ent`: [`Entity`](https://wiki.facepunch.com/gmod/Entity)) -> `(0.25\|1\|number)?` | - |
+| [`SWEP:RemoveHook`](https://github.com/AmyJeanes/Sonic-Screwdriver/blob/main/lua/weapons/swep_sonicsd/shared.lua#L115)(`name`: `string`, `id`: `string`) | - |
+| [`SWEP:SetSonicID`](https://github.com/AmyJeanes/Sonic-Screwdriver/blob/main/lua/weapons/swep_sonicsd/shared.lua#L17)(`id`: `string`) | - |
+| [`SWEP:SetSonicMode`](https://github.com/AmyJeanes/Sonic-Screwdriver/blob/main/lua/weapons/swep_sonicsd/shared.lua#L46)(`mode`: `boolean`) | - |
 <!-- END GENERATED API REFERENCE -->
