@@ -1,4 +1,4 @@
-# _Sidebar
+# Sidebar
 
 _Write an intro for this page above the generated block._
 
