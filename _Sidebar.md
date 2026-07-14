@@ -1,5 +1,3 @@
-# Sidebar
-
 _Write an intro for this page above the generated block._
 
 <!-- BEGIN GENERATED API REFERENCE -->
