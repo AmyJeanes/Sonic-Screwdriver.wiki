@@ -21,7 +21,7 @@ Listen with `SWEP:AddHook(name, id, func)`.
 | [`OnRemove`](https://github.com/AmyJeanes/Sonic-Screwdriver/blob/main/lua/weapons/swep_sonicsd/cl_init.lua#L31)() | Client | [`swep_sonicsd`](swep_sonicsd) |
 | [`PreDrawViewModel`](https://github.com/AmyJeanes/Sonic-Screwdriver/blob/main/lua/weapons/swep_sonicsd/cl_init.lua#L65)(`vm`: [`Entity`](https://wiki.facepunch.com/gmod/Entity), `weapon`: [`Weapon`](https://wiki.facepunch.com/gmod/Weapon), `ply`: [`Player`](https://wiki.facepunch.com/gmod/Player), `keydown1`: `boolean`, `keydown2`: `boolean`) | Client | [`swep_sonicsd`](swep_sonicsd) |
 | [`Reload`](https://github.com/AmyJeanes/Sonic-Screwdriver/blob/main/lua/weapons/swep_sonicsd/init.lua#L151)() | Server | [`swep_sonicsd`](swep_sonicsd) |
-| [`SonicChanged`](https://github.com/AmyJeanes/Sonic-Screwdriver/blob/main/lua/sonicsd/cl_options.lua#L33)() | Shared | [`Weapon`](https://wiki.facepunch.com/gmod/Weapon) / [`swep_sonicsd`](swep_sonicsd) |
+| [`SonicChanged`](https://github.com/AmyJeanes/Sonic-Screwdriver/blob/main/lua/sonicsd/cl_options.lua#L33)() | Shared | [`swep_sonicsd`](swep_sonicsd) / [`Weapon`](https://wiki.facepunch.com/gmod/Weapon) |
 | [`Think`](https://github.com/AmyJeanes/Sonic-Screwdriver/blob/main/lua/weapons/swep_sonicsd/cl_init.lua#L95)(`keydown1`: `boolean`, `keydown2`: `boolean`) | Shared | [`swep_sonicsd`](swep_sonicsd) |
 
 ## Gamemode hooks
