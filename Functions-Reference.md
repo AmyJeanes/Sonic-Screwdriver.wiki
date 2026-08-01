@@ -9,7 +9,7 @@ _Write an intro for this page above the generated block._
 |-|-|
 | [`SonicSD:AddFavorite`](https://github.com/AmyJeanes/Sonic-Screwdriver/blob/main/lua/sonicsd/sh_sonics.lua#L20)(`id`: `string`) | - |
 | [`SonicSD:AddSonic`](https://github.com/AmyJeanes/Sonic-Screwdriver/blob/main/lua/sonicsd/sh_sonics.lua#L88)(`t`: [`sonicsd_sonic`](Sonic-Reference#sonicsd_sonic)) | - |
-| [`SonicSD:GiveSonic`](https://github.com/AmyJeanes/Sonic-Screwdriver/blob/main/lua/sonicsd/sh_sonics.lua#L177)(`ply`: `Player`, `command`: `string?`, `args`: `table`, `noSelect`: `boolean?`) | - |
+| [`SonicSD:GiveSonic`](https://github.com/AmyJeanes/Sonic-Screwdriver/blob/main/lua/sonicsd/sh_sonics.lua#L176)(`ply`: `Player`, `command`: `string?`, `args`: `table`, `noSelect`: `boolean?`) | - |
 | [`SonicSD:IsFavorite`](https://github.com/AmyJeanes/Sonic-Screwdriver/blob/main/lua/sonicsd/sh_sonics.lua#L28)(`id`: `string`) -> `boolean` | - |
 | [`SonicSD:LoadFolder`](https://github.com/AmyJeanes/Sonic-Screwdriver/blob/main/lua/autorun/sonicsd.lua#L9)(`folder`: `string?`, `addonly`: `boolean?`, `noprefix`: `boolean?`) | - |
 | [`SonicSD:RemoveFavorite`](https://github.com/AmyJeanes/Sonic-Screwdriver/blob/main/lua/sonicsd/sh_sonics.lua#L34)(`id`: `string`) | - |
