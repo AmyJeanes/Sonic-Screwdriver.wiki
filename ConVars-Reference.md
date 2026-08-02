@@ -30,4 +30,14 @@ _Write an intro for this page above the generated block._
 | Command | Realm | Description |
 |-|-|-|
 | [`sonicsd_give`](https://github.com/AmyJeanes/Sonic-Screwdriver/blob/main/lua/sonicsd/sh_sonics.lua#L200) | Server | - |
+
+## Debug
+
+_Developer-facing debug convars and commands._
+
+### Debug convars
+
+| ConVar | Default | Flags | Realm | Description |
+|-|-|-|-|-|
+| [`sonic_debug`](https://github.com/AmyJeanes/Sonic-Screwdriver/blob/main/lua/weapons/swep_sonicsd/modules/sh_debug.lua#L59) | `0` | `FCVAR_ARCHIVE` `FCVAR_USERINFO` | Client | Draw the sonic debug overlay |
 <!-- END GENERATED API REFERENCE -->
