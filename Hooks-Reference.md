@@ -34,4 +34,5 @@ Listen with `hook.Add(name, id, func)`.
 | [`CanTool`](https://github.com/AmyJeanes/Sonic-Screwdriver/blob/main/lua/weapons/swep_sonicsd/init.lua#L64)(`self:GetOwner() --[[@as Player]], trace, "")`: `TraceResult`) | Server |
 | [`PhysgunPickup`](https://github.com/AmyJeanes/Sonic-Screwdriver/blob/main/lua/weapons/swep_sonicsd/init.lua#L58)(`self:GetOwner()`: `(`[`Entity`](https://wiki.facepunch.com/gmod/Entity)`\|`[`NULL`](https://wiki.facepunch.com/gmod/NULL), `ent`: [`Entity`](https://wiki.facepunch.com/gmod/Entity)) | Server |
 | [`PlayerUse`](https://github.com/AmyJeanes/Sonic-Screwdriver/blob/main/lua/weapons/swep_sonicsd/init.lua#L52)(`self:GetOwner()`: `(`[`Entity`](https://wiki.facepunch.com/gmod/Entity)`\|`[`NULL`](https://wiki.facepunch.com/gmod/NULL), `ent`: [`Entity`](https://wiki.facepunch.com/gmod/Entity)) | Server |
+| [`SpawnlistContentChanged`](https://github.com/AmyJeanes/Sonic-Screwdriver/blob/main/lua/sonicsd/sh_sonics.lua#L166)() | Shared |
 <!-- END GENERATED API REFERENCE -->

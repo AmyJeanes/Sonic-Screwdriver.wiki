@@ -29,7 +29,7 @@ _Write an intro for this page above the generated block._
 
 | Command | Realm | Description |
 |-|-|-|
-| [`sonicsd_give`](https://github.com/AmyJeanes/Sonic-Screwdriver/blob/main/lua/sonicsd/sh_sonics.lua#L200) | Server | - |
+| [`sonicsd_give`](https://github.com/AmyJeanes/Sonic-Screwdriver/blob/main/lua/sonicsd/sh_sonics.lua#L212) | Server | - |
 
 ## Debug
 
