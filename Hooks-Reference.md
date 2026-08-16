@@ -17,7 +17,7 @@ Listen with `SWEP:AddHook(name, id, func)`.
 | [`Hold`](https://github.com/AmyJeanes/Sonic-Screwdriver/blob/main/lua/weapons/swep_sonicsd/init.lua#L150)(`self.data`: `sonicsd_use`) | Server | `Think()` |
 | [`Holster`](https://github.com/AmyJeanes/Sonic-Screwdriver/blob/main/lua/weapons/swep_sonicsd/cl_init.lua#L38)(`wep`: [`Entity`](https://wiki.facepunch.com/gmod/Entity)) | Client | `Holster(wep:` |
 | [`Initialize`](https://github.com/AmyJeanes/Sonic-Screwdriver/blob/main/lua/weapons/swep_sonicsd/cl_init.lua#L25)() | Shared | [`swep_sonicsd`](swep_sonicsd) / `FirstThink()` |
-| [`ModeChanged`](https://github.com/AmyJeanes/Sonic-Screwdriver/blob/main/lua/weapons/swep_sonicsd/shared.lua#L49)(`mode`: `boolean`) | Shared | `SetSonicMode(mode:` |
+| [`ModeChanged`](https://github.com/AmyJeanes/Sonic-Screwdriver/blob/main/lua/weapons/swep_sonicsd/shared.lua#L58)(`mode`: `boolean`) | Shared | `SetSonicMode(mode:` |
 | [`OnRemove`](https://github.com/AmyJeanes/Sonic-Screwdriver/blob/main/lua/weapons/swep_sonicsd/cl_init.lua#L31)() | Client | `OnRemove()` |
 | [`PreDrawViewModel`](https://github.com/AmyJeanes/Sonic-Screwdriver/blob/main/lua/weapons/swep_sonicsd/cl_init.lua#L65)(`vm`: [`Entity`](https://wiki.facepunch.com/gmod/Entity), `weapon`: [`Weapon`](https://wiki.facepunch.com/gmod/Weapon), `ply`: `Player`, `keydown1`: `boolean`, `keydown2`: `boolean`) | Client | `PreDrawViewModel(vm:` |
 | [`Reload`](https://github.com/AmyJeanes/Sonic-Screwdriver/blob/main/lua/weapons/swep_sonicsd/init.lua#L167)() | Server | `Think()` |
