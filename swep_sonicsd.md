@@ -15,7 +15,7 @@ _Write an intro for this page above the generated block._
 | [`SWEP:GetSonicMode`](https://github.com/AmyJeanes/Sonic-Screwdriver/blob/main/lua/weapons/swep_sonicsd/shared.lua#L50)() -> `boolean` | - |
 | [`SWEP:LoadFolder`](https://github.com/AmyJeanes/Sonic-Screwdriver/blob/main/lua/weapons/swep_sonicsd/shared.lua#L149)(`folder`: `string`, `addonly`: `boolean?`, `noprefix`: `boolean?`) | - |
 | [`SWEP:MoveTARDIS`](https://github.com/AmyJeanes/Sonic-Screwdriver/blob/main/lua/weapons/swep_sonicsd/modules/sh_doctorwho.lua#L51)(`ent`: `any`, `callback`: `fun(success: boolean)`) | - |
-| [`SWEP:PointingAt`](https://github.com/AmyJeanes/Sonic-Screwdriver/blob/main/lua/weapons/swep_sonicsd/modules/sh_doctorwho.lua#L301)(`ent`: [`Entity`](https://wiki.facepunch.com/gmod/Entity)) | - |
+| [`SWEP:PointingAt`](https://github.com/AmyJeanes/Sonic-Screwdriver/blob/main/lua/weapons/swep_sonicsd/modules/sh_doctorwho.lua#L301)(`ent`: [`Entity`](https://wiki.facepunch.com/gmod/Entity)) -> `number?` | - |
 | [`SWEP:RemoveHook`](https://github.com/AmyJeanes/Sonic-Screwdriver/blob/main/lua/weapons/swep_sonicsd/shared.lua#L125)(`name`: `string`, `id`: `string`) | - |
 | [`SWEP:SetSonicID`](https://github.com/AmyJeanes/Sonic-Screwdriver/blob/main/lua/weapons/swep_sonicsd/shared.lua#L26)(`id`: `string`) | - |
 | [`SWEP:SetSonicMode`](https://github.com/AmyJeanes/Sonic-Screwdriver/blob/main/lua/weapons/swep_sonicsd/shared.lua#L56)(`mode`: `boolean`) | - |

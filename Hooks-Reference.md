@@ -11,19 +11,19 @@ Listen with `SWEP:AddHook(name, id, func)`.
 
 | Hook | Realm | Fired on |
 |-|-|-|
-| [`CanMove`](https://github.com/AmyJeanes/Sonic-Screwdriver/blob/main/lua/weapons/swep_sonicsd/init.lua#L54)(`self:GetOwner()`: `(`[`Entity`](https://wiki.facepunch.com/gmod/Entity)`\|`[`NULL`](https://wiki.facepunch.com/gmod/NULL), `ent`: [`Entity`](https://wiki.facepunch.com/gmod/Entity)) | Server | `Go(ent:` |
-| [`CanTool`](https://github.com/AmyJeanes/Sonic-Screwdriver/blob/main/lua/weapons/swep_sonicsd/init.lua#L60)(`self:GetOwner()`: `(`[`Entity`](https://wiki.facepunch.com/gmod/Entity)`\|`[`NULL`](https://wiki.facepunch.com/gmod/NULL), `ent`: [`Entity`](https://wiki.facepunch.com/gmod/Entity)) | Server | `Go(ent:` |
-| [`CanUse`](https://github.com/AmyJeanes/Sonic-Screwdriver/blob/main/lua/weapons/swep_sonicsd/init.lua#L48)(`self:GetOwner()`: `(`[`Entity`](https://wiki.facepunch.com/gmod/Entity)`\|`[`NULL`](https://wiki.facepunch.com/gmod/NULL), `ent`: [`Entity`](https://wiki.facepunch.com/gmod/Entity)) | Server | `Go(ent:` |
-| [`Hold`](https://github.com/AmyJeanes/Sonic-Screwdriver/blob/main/lua/weapons/swep_sonicsd/init.lua#L150)(`self.data`: `sonicsd_use`) | Server | `Think()` |
-| [`Holster`](https://github.com/AmyJeanes/Sonic-Screwdriver/blob/main/lua/weapons/swep_sonicsd/cl_init.lua#L38)(`wep`: [`Entity`](https://wiki.facepunch.com/gmod/Entity)) | Client | `Holster(wep:` |
-| [`Initialize`](https://github.com/AmyJeanes/Sonic-Screwdriver/blob/main/lua/weapons/swep_sonicsd/cl_init.lua#L25)() | Shared | [`swep_sonicsd`](swep_sonicsd) / `FirstThink()` |
-| [`ModeChanged`](https://github.com/AmyJeanes/Sonic-Screwdriver/blob/main/lua/weapons/swep_sonicsd/shared.lua#L58)(`mode`: `boolean`) | Shared | `SetSonicMode(mode:` |
-| [`OnRemove`](https://github.com/AmyJeanes/Sonic-Screwdriver/blob/main/lua/weapons/swep_sonicsd/cl_init.lua#L31)() | Client | `OnRemove()` |
-| [`PreDrawViewModel`](https://github.com/AmyJeanes/Sonic-Screwdriver/blob/main/lua/weapons/swep_sonicsd/cl_init.lua#L65)(`vm`: [`Entity`](https://wiki.facepunch.com/gmod/Entity), `weapon`: [`Weapon`](https://wiki.facepunch.com/gmod/Weapon), `ply`: `Player`, `keydown1`: `boolean`, `keydown2`: `boolean`) | Client | `PreDrawViewModel(vm:` |
-| [`Reload`](https://github.com/AmyJeanes/Sonic-Screwdriver/blob/main/lua/weapons/swep_sonicsd/init.lua#L167)() | Server | `Think()` |
-| [`ResolveTarget`](https://github.com/AmyJeanes/Sonic-Screwdriver/blob/main/lua/weapons/swep_sonicsd/modules/sh_debug.lua#L34)(`trace.Entity`: [`Entity`](https://wiki.facepunch.com/gmod/Entity), `trace`: `TraceResult`) | Server | `Go(ent:` / [`swep_sonicsd`](swep_sonicsd) |
-| [`SonicChanged`](https://github.com/AmyJeanes/Sonic-Screwdriver/blob/main/lua/sonicsd/cl_options.lua#L33)() | Shared | [`swep_sonicsd`](swep_sonicsd) / `SetSonicID(id:` |
-| [`Think`](https://github.com/AmyJeanes/Sonic-Screwdriver/blob/main/lua/weapons/swep_sonicsd/cl_init.lua#L95)(`keydown1`: `boolean`, `keydown2`: `boolean`) | Shared | `Think()` |
+| [`CanMove`](https://github.com/AmyJeanes/Sonic-Screwdriver/blob/main/lua/weapons/swep_sonicsd/init.lua#L54)(`self:GetOwner()`: `(`[`Entity`](https://wiki.facepunch.com/gmod/Entity)`\|`[`NULL`](https://wiki.facepunch.com/gmod/NULL), `ent`: [`Entity`](https://wiki.facepunch.com/gmod/Entity)) | Server | [`swep_sonicsd`](swep_sonicsd) |
+| [`CanTool`](https://github.com/AmyJeanes/Sonic-Screwdriver/blob/main/lua/weapons/swep_sonicsd/init.lua#L60)(`self:GetOwner()`: `(`[`Entity`](https://wiki.facepunch.com/gmod/Entity)`\|`[`NULL`](https://wiki.facepunch.com/gmod/NULL), `ent`: [`Entity`](https://wiki.facepunch.com/gmod/Entity)) | Server | [`swep_sonicsd`](swep_sonicsd) |
+| [`CanUse`](https://github.com/AmyJeanes/Sonic-Screwdriver/blob/main/lua/weapons/swep_sonicsd/init.lua#L48)(`self:GetOwner()`: `(`[`Entity`](https://wiki.facepunch.com/gmod/Entity)`\|`[`NULL`](https://wiki.facepunch.com/gmod/NULL), `ent`: [`Entity`](https://wiki.facepunch.com/gmod/Entity)) | Server | [`swep_sonicsd`](swep_sonicsd) |
+| [`Hold`](https://github.com/AmyJeanes/Sonic-Screwdriver/blob/main/lua/weapons/swep_sonicsd/init.lua#L150)(`self.data`: `sonicsd_use`) | Server | [`swep_sonicsd`](swep_sonicsd) |
+| [`Holster`](https://github.com/AmyJeanes/Sonic-Screwdriver/blob/main/lua/weapons/swep_sonicsd/cl_init.lua#L38)(`wep`: [`Entity`](https://wiki.facepunch.com/gmod/Entity)) | Client | [`swep_sonicsd`](swep_sonicsd) |
+| [`Initialize`](https://github.com/AmyJeanes/Sonic-Screwdriver/blob/main/lua/weapons/swep_sonicsd/cl_init.lua#L25)() | Shared | [`swep_sonicsd`](swep_sonicsd) |
+| [`ModeChanged`](https://github.com/AmyJeanes/Sonic-Screwdriver/blob/main/lua/weapons/swep_sonicsd/shared.lua#L58)(`mode`: `boolean`) | Shared | [`swep_sonicsd`](swep_sonicsd) |
+| [`OnRemove`](https://github.com/AmyJeanes/Sonic-Screwdriver/blob/main/lua/weapons/swep_sonicsd/cl_init.lua#L31)() | Client | [`swep_sonicsd`](swep_sonicsd) |
+| [`PreDrawViewModel`](https://github.com/AmyJeanes/Sonic-Screwdriver/blob/main/lua/weapons/swep_sonicsd/cl_init.lua#L65)(`vm`: [`Entity`](https://wiki.facepunch.com/gmod/Entity), `weapon`: [`Weapon`](https://wiki.facepunch.com/gmod/Weapon), `ply`: `Player`, `keydown1`: `boolean`, `keydown2`: `boolean`) | Client | [`swep_sonicsd`](swep_sonicsd) |
+| [`Reload`](https://github.com/AmyJeanes/Sonic-Screwdriver/blob/main/lua/weapons/swep_sonicsd/init.lua#L167)() | Server | [`swep_sonicsd`](swep_sonicsd) |
+| [`ResolveTarget`](https://github.com/AmyJeanes/Sonic-Screwdriver/blob/main/lua/weapons/swep_sonicsd/modules/sh_debug.lua#L34)(`trace.Entity`: [`Entity`](https://wiki.facepunch.com/gmod/Entity), `trace`: `TraceResult`) | Server | [`swep_sonicsd`](swep_sonicsd) |
+| [`SonicChanged`](https://github.com/AmyJeanes/Sonic-Screwdriver/blob/main/lua/sonicsd/cl_options.lua#L33)() | Shared | [`swep_sonicsd`](swep_sonicsd) |
+| [`Think`](https://github.com/AmyJeanes/Sonic-Screwdriver/blob/main/lua/weapons/swep_sonicsd/cl_init.lua#L95)(`keydown1`: `boolean`, `keydown2`: `boolean`) | Shared | [`swep_sonicsd`](swep_sonicsd) |
 
 ## Gamemode hooks
 
